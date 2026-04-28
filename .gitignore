@@ -1,0 +1,9 @@
+node_modules/
+config.json
+signals*.csv
+signals*.json
+*.log
+.env
+.DS_Store
+.idea/
+.vscode/

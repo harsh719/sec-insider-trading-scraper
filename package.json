@@ -1,0 +1,13 @@
+{
+    "name": "sec-insider-trading-scraper",
+    "version": "0.1.0",
+    "description": "Standalone Node script: pulls SEC EDGAR Form 4 (insider transactions) and Form 144 (notice of intent to sell). Optional MailsFinder enrichment for verified insider emails. Single file, zero deps, Node 20+.",
+    "type": "module",
+    "main": "scrape.js",
+    "scripts": {
+        "start": "node scrape.js",
+        "form4": "node scrape.js --form=4",
+        "form144": "node scrape.js --form=144"
+    },
+    "license": "MIT"
+}

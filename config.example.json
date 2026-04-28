@@ -1,0 +1,8 @@
+{
+    "enableEmailEnrichment": true,
+    "mailsfinderApiKey": "PASTE_YOUR_MAILSFINDER_API_KEY_HERE",
+    "domainResolveConcurrency": 6,
+    "emailLookupConcurrency": 6,
+    "outputCsv": "insider_signals.csv",
+    "outputJson": "insider_signals.json"
+}
